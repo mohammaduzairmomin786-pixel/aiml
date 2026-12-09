@@ -35,3 +35,4 @@ D.children = [F]
 # Run BFS
 print("BFS traversal of the tree:")
 bfs(A)
+print("Searching in tree using BFS:")
